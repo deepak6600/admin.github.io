@@ -1187,6 +1187,78 @@
         }
         .status-item-value.on { color: var(--accent-green); }
         .status-item-value.off { color: var(--accent-red); }
+        .perm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 0.85rem;
+        }
+        .perm-item {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            box-shadow: 0 3px 0 rgba(0, 0, 0, 0.35);
+            transition: transform 0.2s ease;
+        }
+        .perm-item:hover {
+            transform: translateY(-2px);
+        }
+        .perm-item.perm-allowed {
+            background: rgba(46, 204, 113, 0.12);
+            border-color: rgba(63, 185, 80, 0.45);
+        }
+        .perm-item.perm-denied {
+            background: rgba(248, 81, 73, 0.12);
+            border-color: rgba(248, 81, 73, 0.45);
+        }
+        .perm-item.perm-unknown {
+            background: rgba(227, 179, 65, 0.12);
+            border-color: rgba(227, 179, 65, 0.45);
+        }
+        .perm-item.perm-optional {
+            background: rgba(139, 148, 158, 0.08);
+            border-color: rgba(139, 148, 158, 0.3);
+        }
+        .perm-item .perm-label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #f0f6fc;
+        }
+        .perm-item .perm-sub {
+            font-size: 0.74rem;
+            color: #95a5a6;
+        }
+        .perm-item .status-item-value {
+            margin-left: 0;
+            font-size: 0.85rem;
+        }
+        .status-item-value.warn { color: #f39c12; }
+        .status-item-value.opt { color: #95a5a6; }
+        .perm-summary-banner {
+            margin: 14px 0 18px 0;
+            padding: 12px 15px;
+            border-radius: 10px;
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+        .perm-summary-banner.all-ok {
+            background: rgba(46, 204, 113, 0.14);
+            border: 1px solid rgba(63, 185, 80, 0.45);
+            color: #a7f3d0;
+        }
+        .perm-summary-banner.has-missing {
+            background: rgba(248, 81, 73, 0.14);
+            border: 1px solid rgba(248, 81, 73, 0.45);
+            color: #fecdd3;
+        }
+        .perm-summary-banner.needs-update {
+            background: rgba(227, 179, 65, 0.14);
+            border: 1px solid rgba(227, 179, 65, 0.45);
+            color: #fde68a;
+        }
         .battery-level {
             width: 100%;
             background-color: var(--secondary-dark);
